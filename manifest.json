@@ -4,8 +4,8 @@
   "cell_size": 16,
   "columns": 8,
   "rows": 8,
-  "rows_used": 6,
-  "count": 47,
+  "rows_used": 7,
+  "count": 55,
   "sheet": "ui-kit-pixel-sheet.png",
   "palette_colours": 16,
   "sprites": [
@@ -50,11 +50,21 @@
     "check_on",
     "radio_off",
     "radio_on",
-    "tab_off",
     "tab_on",
+    "tab_off",
     "scroll_track",
     "scroll_thumb",
     "badge_red",
-    "badge_green"
-  ]
+    "badge_green",
+    "badge_blue",
+    "badge_gold",
+    "cursor_hand",
+    "cursor_sword",
+    "slider_knob",
+    "btn_close",
+    "arrow_l",
+    "arrow_r"
+  ],
+  "version": "1.1.0",
+  "mockup": "mockup.png"
 }
