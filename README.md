@@ -61,5 +61,4 @@ Notes: 16px cells only (no 32px or x4 versions yet). Panel and frame parts are s
 | badge_red | sprites/badge_red.png |
 | badge_green | sprites/badge_green.png |
 
-Rebuild: node scripts/ui-kit-pixel-gen.mjs
 No random numbers: the drawing is fixed code, so the output is the same on each run.
